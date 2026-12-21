@@ -1,0 +1,201 @@
+# 2026年9月28日〜12月20日の公演（アイマスDB・公式発表より）
+# 「全員」はその公演で名前の出た出演者全員に展開する
+@live id=20261107_gk_shirube_final_d1 tour=t_gk_shirube title=学園アイドルマスター LIVE TOUR -標- ファイナル公演 day=DAY1 date=2026-11-07 time=17:00 venue=v_k_arena brand=gk event=solo perf=cast stream=true lv=false archive=true status=confirmed
+1|main|標 (Piano ver.)|全員
+2|main|みちなるひろがる|ゆめぱしー［伊藤舞音、川村玲奈］
+3|main|神かわいい|飯田ヒカル
+4|main|クライアイ|天音ゆかり
+5|main|ENDLESS DANCE|全員
+6|main|nazonazo|長月あおい
+7|main|春と光|松田彩音
+8|main|サンフェーデッド|川村玲奈
+9|main|ツキノカメ|春咲暖
+10|main|Luna say maybe|小鹿なお
+11|main|キミとセミブルー|飯田ヒカル、伊藤舞音、湊みや
+12|main|Feel Jewel Dream|七瀬つむぎ
+13|main|「ねえ、言っちゃうよ。」|花岩香奈、湊みや、川村玲奈
+14|main|重なる夜空の痕跡に|薄井友里
+15|main|空と約束|伊藤舞音
+16|main|Star-mine|Begrazia［松田彩音、陽高真白、春咲暖］
+17|main|Private Glitter|湊みや
+18|main|いつかのわたし|花岩香奈
+19|main|SUGAR FLAVOR|RippleSign［七瀬つむぎ、薄井友里］
+20|main|Cosmetic|陽高真白
+21|main|Agitato|長月あおい、花岩香奈、松田彩音
+22|main|慟哭のコンチェルト|小鹿なお、春咲暖|premiere
+23|main|ミラクルナナウ(ﾟ∀ﾟ)！|七瀬つむぎ、花岩香奈、薄井友里、松田彩音
+24|main|ハッピーミルフィーユ|長月あおい、小鹿なお、飯田ヒカル、川村玲奈、天音ゆかり
+25|main|仮装狂騒曲|伊藤舞音、湊みや、春咲暖、陽高真白
+26|main|修楽旅行|全員
+27|main|ガラクタロード|全員
+28|encore|アンバランス|乖轟［天音ゆかり、七瀬つむぎ］|premiere
+29|encore|Campus mode!!|全員
+30|encore|初 (Orchestra ver.)|全員
+
+@live id=20261108_gk_shirube_final_d2 tour=t_gk_shirube title=学園アイドルマスター LIVE TOUR -標- ファイナル公演 day=DAY2 date=2026-11-08 time=17:00 venue=v_k_arena brand=gk event=solo perf=cast stream=true lv=false archive=true status=confirmed
+1|main|め|川村玲奈
+2|main|ミラクルナナウ(ﾟ∀ﾟ)！|七瀬つむぎ、花岩香奈、薄井友里、松田彩音
+3|main|ORDER FAKE|小鹿なお
+4|main|Roar|陽高真白
+5|main|Howling over the World|全員
+6|main|ハッピーミルフィーユ|長月あおい、小鹿なお、川村玲奈、天音ゆかり
+7|main|36℃ U・B・U|薄井友里
+8|main|ワタシカワイイアヒルノコ|伊藤舞音
+9|main|Agitato|七瀬つむぎ、薄井友里、春咲暖
+10|main|雨上がりのアイリス|Re;IRIS［長月あおい、小鹿なお、飯田ヒカル］
+11|main|L'Espoir|七瀬つむぎ
+12|main|Ride on Beat|湊みや
+13|main|濡羽色の薄明|天音ゆかり|premiere
+14|main|「ねえ、言っちゃうよ。」|小鹿なお、春咲暖、陽高真白
+15|main|ときめきエモーション|REVERSI［花岩香奈、湊みや］
+16|main|FANTASTIC GATHERING!|飯田ヒカル、陽高真白|premiere
+17|main|クライアイ|天音ゆかり
+18|main|海奏ララバイ|春咲暖
+19|main|Fighting My Way|長月あおい
+20|main|グースーピー|松田彩音
+21|main|仮装狂騒曲|伊藤舞音、湊みや、春咲暖、陽高真白
+22|main|アンバランス|乖轟［天音ゆかり、七瀬つむぎ］
+23|main|クロスファイア|長月あおい、松田彩音|premiere
+24|main|白線|花岩香奈
+25|main|古今東西ちょちょいのちょい|伊藤舞音、川村玲奈、薄井友里
+26|main|修楽旅行|全員
+27|encore|初 (Orchestra ver.)|全員
+28|encore|ガラクタロード|全員
+29|encore|標|全員
+
+@live id=20261128_cg_15th_party_d1 tour=t_cg_15th_party title=THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～for your ONE～ day=DAY1 LOVE-Party/CHILL-Party date=2026-11-28 time=17:00 venue=v_k_arena brand=cg event=solo perf=cast stream=true lv=false archive=true status=confirmed
+1|main|パステルピンクな恋|LOVE-Party
+2|main|Palette|牧野由依、大橋彩香、種﨑敦美
+3|main|Poppin' para Pong!|春瀬なつみ、黒沢ともよ、都丸ちよ
+4|main|もしも「カワイイ」が世界からなくなっても|佳村はるか、山本希望
+5|main|きゅん・きゅん・まっくす|黒沢ともよ、藍原ことみ、中島由貴、都丸ちよ、小森結梨
+6|main|大好きのブーケ|種﨑敦美、牧野由依、木村珠莉
+7|main|書きかけのラブレター|山本希望、小森結梨、春瀬なつみ
+8|main|shabon song|中島由貴、藍原ことみ、大橋彩香、佳村はるか、黒沢ともよ、木村珠莉
+9|main|Snow*Love|中島由貴、春瀬なつみ、小森結梨、都丸ちよ
+10|main|無限L∞PだLOVE♡|藍原ことみ、大橋彩香、牧野由依、木村珠莉、山本希望、佳村はるか
+11|main|シンデレラNo.1|LOVE-Party
+12|main|とんでいっちゃいたいの|CHILL-Party
+13|main|すりーぷすきっぷ|立花日菜、五十嵐裕美、天野聡美
+14|main|Flip Flop|髙野麻美、のぐちゆり、金子有希、上坂すみれ、新田ひより
+15|main|Happy×2 Days|森下来奈、五十嵐裕美、大坪由佳
+16|main|認めてくれなくたっていいよ|のぐちゆり、星希成奏、髙野麻美、金子有希、立花日菜
+17|main|オレンジタイム|松嵜麗、星希成奏、立花日菜
+18|main|Athanasia|新田ひより、森下来奈、天野聡美
+19|main|さよならアンドロメダ|松嵜麗、上坂すみれ、大坪由佳
+20|main|Nightwear|金子有希、のぐちゆり、森下来奈、大坪由佳、髙野麻美
+21|main|Life is HaRMONY|新田ひより、上坂すみれ、天野聡美、松嵜麗、五十嵐裕美、星希成奏
+22|main|シンデレラNo.1|CHILL-Party
+23|encore|クロス×オーバー！|全員
+24|encore|HOURGLASS|全員
+
+@live id=20261129_cg_15th_party_d2 tour=t_cg_15th_party title=THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～for your ONE～ day=DAY2 FABULOUS-Party/MIRACLE-Party date=2026-11-29 time=17:00 venue=v_k_arena brand=cg event=solo perf=cast stream=true lv=false archive=true status=confirmed
+1|main|Nation Blue|FABULOUS-Party
+2|main|Starry Night|安野希世乃、千菅春香、原田彩楓、村中知、松田颯水
+3|main|ストリート・ランウェイ|青木瑠璃子、松井恵理子、福原綾香、河瀬茉希、青木志貴
+4|main|Cookie Dough|原田彩楓、飯田友子、村中知
+5|main|咲いてJewel|神谷早矢佳、青木志貴、福原綾香、千菅春香
+6|main|ROSE 〜禁じられた愛〜|安野希世乃、河瀬茉希、関口理咲
+7|main|星環世界|飯田友子、青木瑠璃子、松井恵理子
+8|main|N.O.R. 〜Notes of Revolution〜 革命についての覚書|千菅春香、松田颯水、福原綾香、関口理咲
+9|main|Just Us Justice|村中知、松井恵理子、神谷早矢佳、青木志貴、原田彩楓
+10|main|Unlock Starbeat|河瀬茉希、関口理咲、松田颯水、青木瑠璃子、安野希世乃、神谷早矢佳、飯田友子
+11|main|シンデレラNo.1|FABULOUS-Party
+12|main|お願い！シンデレラ|MIRACLE-Party
+13|main|Take me☆Take you|深川芹亜、三宅麻理恵、高橋花林、安齋由香里、原優子
+14|main|恋が咲く季節|武田羅梨沙多胡、会沢紗弥、花井美春
+15|main|WINTER and WINDOW|武田羅梨沙多胡、松永あかね、原涼子、深川芹亜
+16|main|Never ends|会沢紗弥、渕上舞、梅澤めぐ
+17|main|Absolute NIne|原優子、花井美春、原涼子、安齋由香里、高橋花林
+18|main|Trust me|梅澤めぐ、渕上舞、三宅麻理恵、深川芹亜、松永あかね
+19|main|Let's Sail Away!!!|安齋由香里、会沢紗弥、高橋花林
+20|main|Brand new!|原涼子、梅澤めぐ、松永あかね
+21|main|輝く世界の魔法|武田羅梨沙多胡、渕上舞、三宅麻理恵、原優子、花井美春
+22|main|シンデレラNo.1|MIRACLE-Party
+23|encore|クロス×オーバー！|牧野由依、全員
+24|encore|HOURGLASS|牧野由依、全員
+
+@live id=20261219_sc_refrac7ions_sb_d1 tour=t_sc_refrac7ions_sb title=shiny, the first REFRAC7IONS "Still blue" day=DAY1 date=2026-12-19 time=18:00 venue=v_yoyogi_1 brand=sc event=solo perf=cast stream=true lv=false archive=true status=confirmed
+1|main|カウントダウンラブ|I'm a Cutie Finder
+2|main|KAWAII♡めたもる交響曲|I'm a Cutie Finder
+3|main|キミ恋Cue世主♡|I'm a Cutie Finder
+4|main|また明日|Fumage
+5|main|輝きにかわる|ザ・ふたりトラベラー
+6|main|We can go now!|Sonic Heart (and Signal)
+7|main|相合学舎|No 1 feel alone
+8|main|SUPER DUPER DREAMER|Σ Desire
+9|main|散花-sanka-|彼岸流
+10|main|BEAST MODE|Σ Desire
+11|main|Broken Halo|Σ Desire
+12|main|紅花-benibana-|彼岸流
+13|main|還り水-KAERIMIZU-|彼岸流
+14|main|Karma|Fumage
+15|main|Ring Ring Ringの魔法|ザ・ふたりトラベラー
+16|main|AnsokuKaku45°|Fumage
+17|main|Monad|Fumage
+18|main|街角メランコリー|ザ・ふたりトラベラー
+19|main|ロンリー・デイト水性白書|ザ・ふたりトラベラー
+20|main|Real Mind Shakes|Σ Desire
+21|main|NEO THEORY FANTASY|彼岸流
+22|main|アイノウ|I'm a Cutie Finder
+23|main|ボーダーレス・ノンストレス|Sonic Heart (and Signal)
+24|main|Oh Yeah!!|Sonic Heart (and Signal)
+25|main|完全上昇DAYS|Sonic Heart (and Signal)
+26|main|Tokyo自由系*ガール|No 1 feel alone
+27|main|My time|No 1 feel alone
+28|main|24:00 Lazy Blue|No 1 feel alone
+29|main|Spread the Wings!!|全員
+30|main|OVERLAY OF HOPES|全員
+
+@live id=20261220_sc_refrac7ions_sb_d2 tour=t_sc_refrac7ions_sb title=shiny, the first REFRAC7IONS "Still blue" day=DAY2 date=2026-12-20 time=17:00 venue=v_yoyogi_1 brand=sc event=solo perf=cast stream=true lv=false archive=true status=confirmed
+1|main|ボーダーレス・ノンストレス|Sonic Heart (and Signal)
+2|main|Oh Yeah!!|Sonic Heart (and Signal)
+3|main|完全上昇DAYS|Sonic Heart (and Signal)
+4|main|ビーチブレイバー|Σ Desire
+5|main|常咲の庭|彼岸流
+6|main|GOTCHA|No 1 feel alone
+7|main|学祭革命夜明け前|I'm a Cutie Finder
+8|main|Karma|Fumage
+9|main|Ring Ring Ringの魔法|ザ・ふたりトラベラー
+10|main|AnsokuKaku45°|Fumage
+11|main|Monad|Fumage
+12|main|街角メランコリー|ザ・ふたりトラベラー
+13|main|ロンリー・デイト水性白書|ザ・ふたりトラベラー
+14|main|SUPER DUPER DREAMER|Σ Desire
+15|main|散花-sanka-|彼岸流
+16|main|BEAST MODE|Σ Desire
+17|main|Broken Halo|Σ Desire
+18|main|紅花-benibana-|彼岸流
+19|main|還り水-KAERIMIZU-|彼岸流
+20|main|Forbidden Paradise|Fumage
+21|main|ハピリリ|ザ・ふたりトラベラー
+22|main|過純性ブリーチ|Sonic Heart (and Signal)
+23|main|Tokyo自由系*ガール|No 1 feel alone
+24|main|My time|No 1 feel alone
+25|main|24:00 Lazy Blue|No 1 feel alone
+26|main|カウントダウンラブ|I'm a Cutie Finder
+27|main|KAWAII♡めたもる交響曲|I'm a Cutie Finder
+28|main|キミ恋Cue世主♡|I'm a Cutie Finder
+29|main|Spread the Wings!!|全員
+30|main|OVERLAY OF HOPES|全員
+
+# xR LIVE REVIVAL。はんげつであえたらは2024年3月の同名公演と同一構成（公式発表）なのでセトリを複製
+@copy id=20261212_765as_hangetsu_rv_yua from=20240316_765as_hangetsu_yua tour=t_xr_revival2026 title=xR LIVE REVIVAL 菊地 真・萩原 雪歩 twin live "はんげつであえたら" ～友藍～ day=友藍 date=2026-12-12 time=12:00 venue=v_osaka_orix brand=765as event=solo perf=xr
+@copy id=20261212_765as_hangetsu_rv_hia from=20240317_765as_hangetsu_hia tour=t_xr_revival2026 title=xR LIVE REVIVAL 菊地 真・萩原 雪歩 twin live "はんげつであえたら" ～悲藍～ day=悲藍 date=2026-12-12 time=15:30 venue=v_osaka_orix brand=765as event=solo perf=xr
+@copy id=20261212_765as_hangetsu_rv_jua from=20240317_765as_hangetsu_jua tour=t_xr_revival2026 title=xR LIVE REVIVAL 菊地 真・萩原 雪歩 twin live "はんげつであえたら" ～純藍～ day=純藍 date=2026-12-12 time=19:00 venue=v_osaka_orix brand=765as event=solo perf=xr
+@live id=20261213_cg_popn_rv_evening tour=t_xr_revival2026 title=xR LIVE REVIVAL Pop'n ToyBox!! もういっかい！ day=夕方公演 date=2026-12-13 time=16:00 venue=v_osaka_orix brand=cg event=event perf=xr stream=false lv=false archive=false status=confirmed
+# 歌唱は2026年8月の夕方公演の同じ曲から引き継ぐ（copyperf）
+1|main|Poppin' para Pong!||copyperf:20260813_cg_popn_evening
+2|main|Romantic Now||copyperf:20260813_cg_popn_evening
+3|main|ギョーてん！しーわーるど！||copyperf:20260813_cg_popn_evening
+4|main|にんぎょひめ練習中！||copyperf:20260813_cg_popn_evening
+5|main|みんなのきもち||copyperf:20260813_cg_popn_evening
+6|main|Nocturne||copyperf:20260813_cg_popn_evening
+7|main|弾丸サバイバー||copyperf:20260813_cg_popn_evening
+8|main|Max Beat||copyperf:20260813_cg_popn_evening
+9|main|熱情エナモラル||copyperf:20260813_cg_popn_evening
+10|main|レッド・ソール||copyperf:20260813_cg_popn_evening
+11|main|Love∞Destiny||copyperf:20260813_cg_popn_evening
+12|main|とくとく…… とく……||copyperf:20260813_cg_popn_evening
+13|main|Morgana||copyperf:20260813_cg_popn_evening
+14|main|プライスレス ドーナッCyu♡||copyperf:20260813_cg_popn_evening

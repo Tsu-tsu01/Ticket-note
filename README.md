@@ -72,6 +72,21 @@ node scripts/build-songs.mjs     # → data/songs.csv
 
 解決できなかった名前は実行時に一覧で出る。`idols.csv` の `alias` か `units.csv` に足せば次から通る。
 
+
+### 新しい公演・楽曲だけを足す（全体を作り直さない）
+
+`lives.csv` / `setlists/*.csv` は CSV を直接育ててきた分があるので、`build-lives.mjs` で全再生成すると消える公演が出る。
+新しい公演を足すときは追記用のスクリプトを使う。
+
+```bash
+node scripts/add-songs.mjs data/_source/songs-2026-late.tsv     # 新曲を songs.csv に追記
+node scripts/append-lives.mjs data/_source/lives/2026-late.txt  # 公演とセトリを追記（同じ live_id は置き換え）
+node scripts/validate.mjs --write
+```
+
+`append-lives.mjs` では `@live` に加えて、リバイバル公演用の `@copy id=新ID from=元ID ...`、
+歌唱者の「全員」展開、「〇〇-Party」のようなブロック名義の展開、`copyperf:<live_id>` フラグが使える。
+
 ### 公演とセットリスト
 
 セトリwikiから取り込む場合は HTML パーサが使える。

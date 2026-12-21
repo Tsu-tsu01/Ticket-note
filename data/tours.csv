@@ -1,5 +1,5 @@
 tour_id,name,name_short,brand_id,year,start_date,end_date,verified,notes
-t_gk_shirube,学園アイドルマスター LIVE TOUR -標-,学マス 標,gk,2026,2026-08-20,,false,
+t_gk_shirube,学園アイドルマスター LIVE TOUR -標-,学マス 標,gk,2026,2026-08-20,2026-11-08,false,
 t_gk_hif,学園アイドルマスター The 2nd Period Hatsuboshi IDOL FESTIVAL,学マス HIF,gk,2026,2026-06-06,2026-06-07,false,
 t_gk_hif_sel,学園アイドルマスター The 2nd Period H.I.F選抜試験,学マス HIF選抜,gk,2026,2026-05-16,2026-05-17,false,
 t_gk_ongakusai,学園アイドルマスター 初星音楽祭,学マス 初星音楽祭,gk,2026,2026-02-28,2026-03-01,false,
@@ -141,3 +141,6 @@ t_gk_fukuoka,学園アイドルマスター LIVE TOUR -標- 福岡公演,学マ�
 t_sm_11th_ever,THE IDOLM@STER SideM 11th STAGE 〜EVER EVER@FTER〜,SideM 11th,sm,2026,2026-09-12,2026-09-13,false,
 t_ml_14th_live,THE IDOLM@STER MILLION LIVE! 14thLIVE,ML 14th,ml,2026,2026-09-19,2026-09-21,false,
 t_sc_solo_masterpiece,283 PRODUCTION Solo Live Collection -Master ShowPiece-,SC Solo Live Master ShowPiece,sc,2026,2026-09-26,2026-09-27,false,
+t_cg_15th_party,THE IDOLM@STER CINDERELLA GIRLS 15th ANNIVERSARY PARTY!!!! ～for your ONE～,CG 15th PARTY,cg,2026,2026-11-28,2026-11-29,false,
+t_sc_refrac7ions_sb,"shiny, the first REFRAC7IONS ""Still blue""",REFRAC7IONS Still blue,sc,2026,2026-12-19,2026-12-20,false,
+t_xr_revival2026,xR LIVE REVIVAL,xR REVIVAL 2026,crossover,2026,2026-12-12,2026-12-13,false,はんげつであえたら／Pop'n ToyBox!! もういっかい！
