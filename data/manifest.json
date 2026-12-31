@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T12:10:32.810Z",
+  "generated_at": "2026-12-31T01:03:26.132Z",
   "masters": [
     "brands.csv",
     "idols.csv",
@@ -106,8 +106,8 @@
     "brands": 11,
     "idols": 254,
     "songs": 2035,
-    "venues": 102,
-    "lives": 427,
-    "setlist_rows": 9739
+    "venues": 103,
+    "lives": 431,
+    "setlist_rows": 9883
   }
 }

@@ -426,3 +426,7 @@ live_id,tour_id,title,day_label,date,start_time,venue_id,brand_id,event_type,per
 20261212_765as_hangetsu_rv_hia,t_xr_revival2026,"xR LIVE REVIVAL 菊地 真・萩原 雪歩 twin live ""はんげつであえたら"" ～悲藍～",悲藍,2026-12-12,15:30,v_osaka_orix,765as,solo,xr,false,false,false,confirmed,,false,
 20261212_765as_hangetsu_rv_jua,t_xr_revival2026,"xR LIVE REVIVAL 菊地 真・萩原 雪歩 twin live ""はんげつであえたら"" ～純藍～",純藍,2026-12-12,19:00,v_osaka_orix,765as,solo,xr,false,false,false,confirmed,,false,
 20261213_cg_popn_rv_evening,t_xr_revival2026,xR LIVE REVIVAL Pop'n ToyBox!! もういっかい！,夕方公演,2026-12-13,16:00,v_osaka_orix,cg,event,xr,false,false,false,confirmed,,false,
+20261226_sm_wis_nagano_d1_day,t_sm_fancom_wis,315 Production presents F@NTASTIC BATTLE FES ～Wanna step in～ 長野公演,DAY1 昼公演,2026-12-26,12:00,v_hokuto_bunka,sm,event,xr,true,false,true,confirmed,,false,
+20261226_sm_wis_nagano_d1_night,t_sm_fancom_wis,315 Production presents F@NTASTIC BATTLE FES ～Wanna step in～ 長野公演,DAY1 夜公演,2026-12-26,17:00,v_hokuto_bunka,sm,event,xr,true,false,true,confirmed,,false,
+20261227_sm_wis_nagano_d2_day,t_sm_fancom_wis,315 Production presents F@NTASTIC BATTLE FES ～Wanna step in～ 長野公演,DAY2 昼公演,2026-12-27,12:00,v_hokuto_bunka,sm,event,xr,true,false,true,confirmed,,false,
+20261227_sm_wis_nagano_d2_night,t_sm_fancom_wis,315 Production presents F@NTASTIC BATTLE FES ～Wanna step in～ 長野公演,DAY2 夜公演,2026-12-27,17:00,v_hokuto_bunka,sm,event,xr,true,false,true,confirmed,,false,

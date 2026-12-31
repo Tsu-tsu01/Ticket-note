@@ -1,0 +1,152 @@
+# SideM F@NFES ～Wanna step in～ 長野公演（MR）。セトリは公開まとめ記事より（2026-12-31取得）。ボーカルバトル・全員曲は全公演共通と記載
+@live id=20261226_sm_wis_nagano_d1_day tour=t_sm_fancom_wis title=315 Production presents F@NTASTIC BATTLE FES ～Wanna step in～ 長野公演 day=DAY1 昼公演 date=2026-12-26 time=12:00 venue=v_hokuto_bunka brand=sm event=event perf=xr stream=true lv=false archive=true status=confirmed
+1|main|GLORIA MOMENT (short ver.)|Jupiter
+2|main|Tone's Destiny (short ver.)|Altessimo
+3|main|スマイル・エンゲージ (short ver.)|Beit
+4|main|YELL OF DELIGHT (short ver.)|W
+5|main|Delicious Delivery (short ver.)|Café Parade
+6|main|もふデビ★うぉんてっど (short ver.)|もふもふえん
+7|main|Dance in the school! (short ver.)|S.E.M
+8|main|We're the one (short ver.)|C.FIRST
+9|main|STAY TUNED ORBIT|Jupiter
+10|main|Inner Dignity|Jupiter
+11|main|Infinite Octave!|Altessimo
+12|main|mermaid fermata|Altessimo
+13|main|Platinum MASK|Beit
+14|main|Avenue Illusion!|Beit
+15|main|SUPER KICK & RAP|W
+16|main|Feeeel Gooood!|W
+17|main|Reversed Masquerade|Café Parade
+18|main|Pavé Étoiles|Café Parade
+19|main|もっふ・いんざぼっくす♪|もふもふえん
+20|main|もふ・きゅ～と・デイズ☆|もふもふえん
+21|main|From Teacher To Future!|S.E.M
+22|main|√EVOLUTION|S.E.M
+23|main|Trust me now|C.FIRST
+24|main|Face the World|C.FIRST
+25|main|HAPPY×HAPPYミーティング (short ver.)|天ヶ瀬冬馬
+26|main|Resonate Blessing (short ver.)|都築圭
+27|main|カラフル・シンメトリー (short ver.)|渡辺みのり
+28|main|HOT INSPIRATION 〜世界のテッペンYeah!〜 (short ver.)|蒼井悠介
+29|main|Piece Montee (short ver.)|東雲荘一郎
+30|main|我が混沌のサバト・マリアージュ (short ver.)|アスラン＝ベルゼビュートⅡ世
+31|main|ほっぷ・すてっぷ・ハイ、しーぷ！ (short ver.)|岡村直央
+32|main|Fireworks -Wanna Be A Star- (short ver.)|山下次郎
+33|main|GO NEXT (short ver.)|天峰秀
+34|main|PRIDE STAR (short ver.)|天ヶ瀬冬馬、都築圭、渡辺みのり、蒼井悠介、東雲荘一郎、アスラン＝ベルゼビュートⅡ世、岡村直央、山下次郎、天峰秀
+35|main|NAME US ZENITH!|全員
+36|encore|SUPREME STARS !!!|全員
+
+@live id=20261226_sm_wis_nagano_d1_night tour=t_sm_fancom_wis title=315 Production presents F@NTASTIC BATTLE FES ～Wanna step in～ 長野公演 day=DAY1 夜公演 date=2026-12-26 time=17:00 venue=v_hokuto_bunka brand=sm event=event perf=xr stream=true lv=false archive=true status=confirmed
+1|main|GLORIA MOMENT (short ver.)|Jupiter
+2|main|Tone's Destiny (short ver.)|Altessimo
+3|main|スマイル・エンゲージ (short ver.)|Beit
+4|main|YELL OF DELIGHT (short ver.)|W
+5|main|Delicious Delivery (short ver.)|Café Parade
+6|main|もふデビ★うぉんてっど (short ver.)|もふもふえん
+7|main|Dance in the school! (short ver.)|S.E.M
+8|main|We're the one (short ver.)|C.FIRST
+9|main|Platinum MASK|Beit
+10|main|Magic of Princess|Beit
+11|main|Trust me now|C.FIRST
+12|main|来来美食|C.FIRST
+13|main|SUPER KICK & RAP|W
+14|main|PLAY FOR FUN-TASY|W
+15|main|もっふ・いんざぼっくす♪|もふもふえん
+16|main|そだてっ！たいむかぷせる|もふもふえん
+17|main|STAY TUNED ORBIT|Jupiter
+18|main|運命光年|Jupiter
+19|main|From Teacher To Future!|S.E.M
+20|main|Eterniteen Age!!!|S.E.M
+21|main|Infinite Octave!|Altessimo
+22|main|ディソナンス・エデン|Altessimo
+23|main|Reversed Masquerade|Café Parade
+24|main|Dear you, Cheers!!|Café Parade
+25|main|HAPPY×HAPPYミーティング (short ver.)|天ヶ瀬冬馬
+26|main|Resonate Blessing (short ver.)|都築圭
+27|main|カラフル・シンメトリー (short ver.)|渡辺みのり
+28|main|HOT INSPIRATION 〜世界のテッペンYeah!〜 (short ver.)|蒼井悠介
+29|main|Piece Montee (short ver.)|東雲荘一郎
+30|main|我が混沌のサバト・マリアージュ (short ver.)|アスラン＝ベルゼビュートⅡ世
+31|main|ほっぷ・すてっぷ・ハイ、しーぷ！ (short ver.)|岡村直央
+32|main|Fireworks -Wanna Be A Star- (short ver.)|山下次郎
+33|main|GO NEXT (short ver.)|天峰秀
+34|main|PRIDE STAR (short ver.)|天ヶ瀬冬馬、都築圭、渡辺みのり、蒼井悠介、東雲荘一郎、アスラン＝ベルゼビュートⅡ世、岡村直央、山下次郎、天峰秀
+35|main|NAME US ZENITH!|全員
+36|encore|SUPREME STARS !!!|全員
+
+@live id=20261227_sm_wis_nagano_d2_day tour=t_sm_fancom_wis title=315 Production presents F@NTASTIC BATTLE FES ～Wanna step in～ 長野公演 day=DAY2 昼公演 date=2026-12-27 time=12:00 venue=v_hokuto_bunka brand=sm event=event perf=xr stream=true lv=false archive=true status=confirmed
+1|main|GLORIA MOMENT (short ver.)|Jupiter
+2|main|Tone's Destiny (short ver.)|Altessimo
+3|main|スマイル・エンゲージ (short ver.)|Beit
+4|main|YELL OF DELIGHT (short ver.)|W
+5|main|Delicious Delivery (short ver.)|Café Parade
+6|main|もふデビ★うぉんてっど (short ver.)|もふもふえん
+7|main|Dance in the school! (short ver.)|S.E.M
+8|main|We're the one (short ver.)|C.FIRST
+9|main|もっふ・いんざぼっくす♪|もふもふえん
+10|main|わんだー×まーちんぐ！|もふもふえん
+11|main|Reversed Masquerade|Café Parade
+12|main|À La Carte FREEDOM♪|Café Parade
+13|main|From Teacher To Future!|S.E.M
+14|main|Eterniteen Age!!!|S.E.M
+15|main|Infinite Octave!|Altessimo
+16|main|mermaid fermata|Altessimo
+17|main|SUPER KICK & RAP|W
+18|main|PLAY FOR FUN-TASY|W
+19|main|Trust me now|C.FIRST
+20|main|Sunny day, Perfect day|C.FIRST
+21|main|Platinum MASK|Beit
+22|main|MIRROR of TRUTH|Beit
+23|main|STAY TUNED ORBIT|Jupiter
+24|main|Inner Dignity|Jupiter
+25|main|HAPPY×HAPPYミーティング (short ver.)|天ヶ瀬冬馬
+26|main|Resonate Blessing (short ver.)|都築圭
+27|main|カラフル・シンメトリー (short ver.)|渡辺みのり
+28|main|HOT INSPIRATION 〜世界のテッペンYeah!〜 (short ver.)|蒼井悠介
+29|main|Piece Montee (short ver.)|東雲荘一郎
+30|main|我が混沌のサバト・マリアージュ (short ver.)|アスラン＝ベルゼビュートⅡ世
+31|main|ほっぷ・すてっぷ・ハイ、しーぷ！ (short ver.)|岡村直央
+32|main|Fireworks -Wanna Be A Star- (short ver.)|山下次郎
+33|main|GO NEXT (short ver.)|天峰秀
+34|main|PRIDE STAR (short ver.)|天ヶ瀬冬馬、都築圭、渡辺みのり、蒼井悠介、東雲荘一郎、アスラン＝ベルゼビュートⅡ世、岡村直央、山下次郎、天峰秀
+35|main|NAME US ZENITH!|全員
+36|encore|SUPREME STARS !!!|全員
+
+@live id=20261227_sm_wis_nagano_d2_night tour=t_sm_fancom_wis title=315 Production presents F@NTASTIC BATTLE FES ～Wanna step in～ 長野公演 day=DAY2 夜公演 date=2026-12-27 time=17:00 venue=v_hokuto_bunka brand=sm event=event perf=xr stream=true lv=false archive=true status=confirmed
+1|main|GLORIA MOMENT (short ver.)|Jupiter
+2|main|Tone's Destiny (short ver.)|Altessimo
+3|main|スマイル・エンゲージ (short ver.)|Beit
+4|main|YELL OF DELIGHT (short ver.)|W
+5|main|Delicious Delivery (short ver.)|Café Parade
+6|main|もふデビ★うぉんてっど (short ver.)|もふもふえん
+7|main|Dance in the school! (short ver.)|S.E.M
+8|main|We're the one (short ver.)|C.FIRST
+9|main|Infinite Octave!|Altessimo
+10|main|夢の不思議なラビリンス|Altessimo
+11|main|Trust me now|C.FIRST
+12|main|Face the World|C.FIRST
+13|main|Reversed Masquerade|Café Parade
+14|main|Dear you, Cheers!!|Café Parade
+15|main|Platinum MASK|Beit
+16|main|Magic of Princess|Beit
+17|main|From Teacher To Future!|S.E.M
+18|main|Life's Side Menu!|S.E.M
+19|main|もっふ・いんざぼっくす♪|もふもふえん
+20|main|もふ・きゅ～と・デイズ☆|もふもふえん
+21|main|STAY TUNED ORBIT|Jupiter
+22|main|BRIGHTEST AWAKING|Jupiter
+23|main|SUPER KICK & RAP|W
+24|main|Great Sympathy|W
+25|main|HAPPY×HAPPYミーティング (short ver.)|天ヶ瀬冬馬
+26|main|Resonate Blessing (short ver.)|都築圭
+27|main|カラフル・シンメトリー (short ver.)|渡辺みのり
+28|main|HOT INSPIRATION 〜世界のテッペンYeah!〜 (short ver.)|蒼井悠介
+29|main|Piece Montee (short ver.)|東雲荘一郎
+30|main|我が混沌のサバト・マリアージュ (short ver.)|アスラン＝ベルゼビュートⅡ世
+31|main|ほっぷ・すてっぷ・ハイ、しーぷ！ (short ver.)|岡村直央
+32|main|Fireworks -Wanna Be A Star- (short ver.)|山下次郎
+33|main|GO NEXT (short ver.)|天峰秀
+34|main|PRIDE STAR (short ver.)|天ヶ瀬冬馬、都築圭、渡辺みのり、蒼井悠介、東雲荘一郎、アスラン＝ベルゼビュートⅡ世、岡村直央、山下次郎、天峰秀
+35|main|NAME US ZENITH!|全員
+36|encore|SUPREME STARS !!!|全員
